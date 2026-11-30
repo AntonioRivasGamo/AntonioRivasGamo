@@ -44,62 +44,11 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Programming Languages</h3>
+<h3 align="center">Tech Stack</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="56" /><br><sub><b>Java</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="56" /><br><sub><b>PHP</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=go&theme=dark" width="56" /><br><sub><b>Go</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="56" /><br><sub><b>JavaScript</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="56" /><br><sub><b>TypeScript</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="56" /><br><sub><b>Python</b></sub></td>
-  </tr>
-</table>
-
-<h3 align="center">Frameworks</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="56" /><br><sub><b>Spring Boot</b></sub></td>
-    <td align="center" width="130"><img src="https://cdn.simpleicons.org/junit5/25A162" width="56" /><br><sub><b>JUnit</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=fastapi&theme=dark" width="56" /><br><sub><b>FastAPI</b></sub></td>
-  </tr>
-</table>
-
-<h3 align="center">Databases</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="56" /><br><sub><b>MySQL</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="56" /><br><sub><b>PostgreSQL</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=mongodb&theme=dark" width="56" /><br><sub><b>MongoDB</b></sub></td>
-  </tr>
-</table>
-
-<h3 align="center">DevOps & Tools</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="56" /><br><sub><b>Docker</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=kubernetes&theme=dark" width="56" /><br><sub><b>Kubernetes</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=maven&theme=dark" width="56" /><br><sub><b>Maven</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="56" /><br><sub><b>Postman</b></sub></td>
-    <td align="center" width="130"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="56" /><br><sub><b>Git</b></sub></td>
-  </tr>
-</table>
-
-<h3 align="center">Operating Systems</h3>
-
-<table align="center">
-  <tr>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="56" /><br><sub><b>Linux</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=arch&theme=dark" width="56" /><br><sub><b>Arch</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=debian&theme=dark" width="56" /><br><sub><b>Debian</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=ubuntu&theme=dark" width="56" /><br><sub><b>Ubuntu</b></sub></td>
-    <td align="center" width="110"><img src="https://skillicons.dev/icons?i=redhat&theme=dark" width="56" /><br><sub><b>Red Hat</b></sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="Tech Stack" width="820" />
+</p>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="900" />
