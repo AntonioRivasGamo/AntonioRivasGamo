@@ -7,28 +7,6 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Languages</h3>
-
-<p align="center">
-  <img src="./assets/languages.svg" alt="Languages: English B2, Spanish Native" width="460" />
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="900" />
-</p>
-
-<h3 align="center">Featured Project</h3>
-
-<p align="center">
-  <a href="https://github.com/AntonioRivasGamo/PygmyGoat">
-    <img src="https://github-readme-stats-extended.vercel.app/api/pin/?username=AntonioRivasGamo&repo=PygmyGoat&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="./assets/divider.svg" alt="" width="900" />
-</p>
-
 <h3 align="center">GitHub Stats</h3>
 
 <p align="center">
@@ -48,6 +26,29 @@
 
 <p align="center">
   <img src="./assets/tech-stack.svg" alt="Tech Stack" width="820" />
+</p>
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="900" />
+</p>
+
+
+<p align="center">
+  <img src="./assets/divider.svg" alt="" width="900" />
+</p>
+
+<h3 align="center">Featured Projects</h3>
+
+<p align="center">
+  <a href="https://github.com/AntonioRivasGamo/PygmyGoat">
+    <img src="https://github-readme-stats-extended.vercel.app/api/pin/?username=AntonioRivasGamo&repo=PygmyGoat&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
+  </a>
+</p>
+
+<h3 align="center">Languages</h3>
+
+<p align="center">
+  <img src="./assets/languages.svg" alt="Languages: English B2, Spanish Native" width="460" />
 </p>
 
 <p align="center">
