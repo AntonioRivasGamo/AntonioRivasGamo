@@ -9,12 +9,9 @@
 
 <h3 align="center">Languages</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" width="200"><img src="https://flagcdn.com/w80/gb.png" width="64" alt="English" /><br><sub><b>English</b><br>B2</sub></td>
-    <td align="center" width="200"><img src="https://flagcdn.com/w80/es.png" width="64" alt="Spanish" /><br><sub><b>Spanish</b><br>Native</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/languages.svg" alt="Languages: English B2, Spanish Native" width="460" />
+</p>
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="900" />
@@ -47,7 +44,7 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Languages</h3>
+<h3 align="center">Programming Languages</h3>
 
 <table align="center">
   <tr>
