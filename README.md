@@ -7,12 +7,12 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Idiomas</h3>
+<h3 align="center">Languages</h3>
 
 <table align="center">
   <tr>
-    <td align="center" width="200"><img src="https://flagcdn.com/w80/gb.png" width="64" alt="Inglés" /><br><sub><b>Inglés</b><br>B2</sub></td>
-    <td align="center" width="200"><img src="https://flagcdn.com/w80/es.png" width="64" alt="Español" /><br><sub><b>Español</b><br>Nativo</sub></td>
+    <td align="center" width="200"><img src="https://flagcdn.com/w80/gb.png" width="64" alt="English" /><br><sub><b>English</b><br>B2</sub></td>
+    <td align="center" width="200"><img src="https://flagcdn.com/w80/es.png" width="64" alt="Spanish" /><br><sub><b>Spanish</b><br>Native</sub></td>
   </tr>
 </table>
 
@@ -20,7 +20,7 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Proyecto destacado</h3>
+<h3 align="center">Featured Project</h3>
 
 <p align="center">
   <a href="https://github.com/AntonioRivasGamo/PygmyGoat">
@@ -47,7 +47,7 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Lenguajes</h3>
+<h3 align="center">Languages</h3>
 
 <table align="center">
   <tr>
@@ -70,7 +70,7 @@
   </tr>
 </table>
 
-<h3 align="center">Bases de datos</h3>
+<h3 align="center">Databases</h3>
 
 <table align="center">
   <tr>
@@ -80,7 +80,7 @@
   </tr>
 </table>
 
-<h3 align="center">DevOps y herramientas</h3>
+<h3 align="center">DevOps & Tools</h3>
 
 <table align="center">
   <tr>
@@ -92,7 +92,7 @@
   </tr>
 </table>
 
-<h3 align="center">Sistemas operativos</h3>
+<h3 align="center">Operating Systems</h3>
 
 <table align="center">
   <tr>
@@ -108,7 +108,7 @@
   <img src="./assets/divider.svg" alt="" width="900" />
 </p>
 
-<h3 align="center">Contacto</h3>
+<h3 align="center">Contact</h3>
 
 <table align="center">
   <tr>
