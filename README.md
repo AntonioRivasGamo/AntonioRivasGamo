@@ -40,11 +40,10 @@
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=AntonioRivasGamo&show_icons=true&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=AntonioRivasGamo&show_icons=true&theme=tokyonight_day&bg_color=f4f5f8&border_color=c0c5d8&title_color=2e7de9&text_color=343b58&icon_color=7847bd" />
     <img height="170" src="https://github-stats-extended.vercel.app/api?username=AntonioRivasGamo&show_icons=true&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&icon_color=bb9af7" />
-  </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonioRivasGamo&layout=compact&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&hide=CSS,HTML,TeX,Hack&cache_seconds=21600" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonioRivasGamo&layout=compact&theme=tokyonight_day&bg_color=f4f5f8&border_color=c0c5d8&title_color=2e7de9&text_color=343b58&hide=CSS,HTML,TeX,Hack&cache_seconds=21600" />
-    <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonioRivasGamo&layout=compact&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&hide=CSS,HTML,TeX,Hack&cache_seconds=21600" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonioRivasGamo&layout=compact&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&hide=tex,CSS,html,hack" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonioRivasGamo&layout=compact&theme=tokyonight_day&bg_color=f4f5f8&border_color=c0c5d8&title_color=2e7de9&text_color=343b58&hide=tex,CSS,html,hack" />
+    <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AntonioRivasGamo&layout=compact&theme=tokyonight&bg_color=1a1b26&border_color=3b4261&title_color=7aa2f7&text_color=c0caf5&hide=tex,CSS,html,hack" />
   </picture>
 </p>
 
