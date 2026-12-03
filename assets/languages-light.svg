@@ -1,0 +1,64 @@
+<svg width="460" height="115" viewBox="0 0 460 115" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="flag-gb">
+      <rect x="28" y="37" width="58" height="40" rx="5" />
+    </clipPath>
+    <clipPath id="flag-es">
+      <rect x="256" y="37" width="58" height="40" rx="5" />
+    </clipPath>
+    <style>
+      .lang-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+        font-size: 16px;
+        font-weight: 600;
+        fill: #343b58;
+      }
+      .lang-level {
+        font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+        font-size: 12px;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="458" height="113" rx="6" fill="#f4f5f8" stroke="#c0c5d8" stroke-width="1.5" />
+
+  
+  <line x1="230" y1="24" x2="230" y2="91" stroke="#c0c5d8" stroke-width="1" />
+
+  
+  <g clip-path="url(#flag-gb)">
+    <rect x="28" y="37" width="58" height="40" fill="#012169" />
+    
+    <path d="M28 37 L86 77 M86 37 L28 77" stroke="#ffffff" stroke-width="8" />
+    
+    <path d="M28 37 L86 77 M86 37 L28 77" stroke="#C8102E" stroke-width="4" />
+    
+    <path d="M57 37 V77 M28 57 H86" stroke="#ffffff" stroke-width="13" />
+    
+    <path d="M57 37 V77 M28 57 H86" stroke="#C8102E" stroke-width="7.5" />
+  </g>
+  <rect x="28" y="37" width="58" height="40" rx="5" stroke="#c0c5d8" stroke-width="1" />
+
+  <text x="100" y="54" class="lang-name">English</text>
+  <rect x="100" y="62" width="34" height="20" rx="4" fill="#e6e8f0" stroke="#c8cde0" stroke-width="1" />
+  <text x="117" y="76" text-anchor="middle" class="lang-level" fill="#2e7de9">B2</text>
+
+  
+  <g clip-path="url(#flag-es)">
+    <rect x="256" y="37" width="58" height="10" fill="#AA151B" />
+    <rect x="256" y="47" width="58" height="20" fill="#F1BF00" />
+    <rect x="256" y="67" width="58" height="10" fill="#AA151B" />
+    
+    <rect x="272" y="52" width="6" height="9" rx="2" fill="#AA151B" stroke="#856404" stroke-width="0.7" />
+    <rect x="269.5" y="53" width="1.5" height="8" fill="#d9d9d9" />
+    <rect x="279" y="53" width="1.5" height="8" fill="#d9d9d9" />
+    <path d="M272 51.5 Q275 49.5 278 51.5 Z" fill="#AA151B" />
+  </g>
+  <rect x="256" y="37" width="58" height="40" rx="5" stroke="#c0c5d8" stroke-width="1" />
+
+  <text x="328" y="54" class="lang-name">Spanish</text>
+  <rect x="328" y="62" width="58" height="20" rx="4" fill="#e6e8f0" stroke="#c8cde0" stroke-width="1" />
+  <text x="357" y="76" text-anchor="middle" class="lang-level" fill="#7847bd">Native</text>
+</svg>
